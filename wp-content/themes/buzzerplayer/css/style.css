@@ -3275,6 +3275,9 @@ body:not(.wp-admin) input[type=checkbox] {
 .page-template-template-checkout .paying-form ul .input-radio {
   display: none;
 }
+.page-template-template-checkout .paying-form label[for=payment_method_stripe] {
+  display: none;
+}
 .page-template-template-checkout .woocommerce .col2-set .col-2,
 .page-template-template-checkout .woocommerce-page .col2-set .col-2,
 .page-template-template-checkout .woocommerce .col2-set .col-1,
