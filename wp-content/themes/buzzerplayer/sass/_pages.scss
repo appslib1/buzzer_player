@@ -1815,6 +1815,9 @@
                 display: none;
             }
         }
+        label[for="payment_method_stripe"]{
+            display: none;
+        }
     }
     .woocommerce .col2-set .col-2, 
     .woocommerce-page .col2-set .col-2,
